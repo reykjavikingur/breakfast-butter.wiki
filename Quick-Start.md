@@ -1,4 +1,6 @@
-Globally install the Butter CLI:
+The fastest and easiest way to get started is to snag the Butter-CLI!
+
+Globally install the Butter-CLI:
 ```sh
 npm install -g brkfst-butter-cli
 ```
