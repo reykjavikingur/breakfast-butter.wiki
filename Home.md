@@ -1,1 +1,2 @@
-Welcome to the breakfast-butter wiki!
+Butter is a tool for building Atomic UI Toolkits.
+
