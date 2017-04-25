@@ -1,4 +1,3 @@
-# Atomic Thinking
 Atomic design is a methodology composed of five distinct stages working together to create interface design systems in a more deliberate and hierarchical manner. 
 
 ## 5 Stages of Atomic Design
