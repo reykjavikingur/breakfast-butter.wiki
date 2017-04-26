@@ -9,12 +9,12 @@ $ npm install -g brkfst-butter-cli
 |Command | Description| Flags|
 |:-------|:-----------|:-----|
 |[set](#set) | Set configuration key:value pairs| --key, --value|
-|[install](#install) | Installs butter in the current directory| --username, --password, --overwrite|
+|[install](#install) | Installs butter in the current directory| --username, --password, --overwrite |
 |[create](#create) | Creates the specified [element] |--name, --group, --style, --dna|
 |[launch](#launch) | Launch Butter and listen for changes||
-|[build](#build) | Build Butter||
-|[eject](#eject)| Ejects the butter `~/dist/assets` directory to the specified <path>||
-|[page](#page)|Adds a link to the Butter > Pages Menu|--label, --url|
+|[build](#build) | Build toolkit assets for distribution ||
+|[eject](#eject)| Runs the build command and ejects the toolkit assets directory to the specified [path]||
+|[page](#page)|Adds a link to the `Butter > Pages Menu` | --label, --url |
 
 ### set
 The Butter CLI has a global config file that can be edited by specifying the key:value pairs you wish to update.
@@ -37,7 +37,7 @@ $ butter set --key install --value "https://github.com/reykjavikingur/breakfast-
 $ butter set --key theme --value "my-theme" 
 ```
 
-### Install
+### install
 
 |Flag|Description|
 |:---|:----------|
@@ -52,3 +52,67 @@ Specifying a `--username` and `--password` will create a .htpasswd file in the r
 $ butter install --username "johndoe" --password "F00b4rH4x0R" --overwrite
 ```
 > If you do not specify the username or password you can skip the prompt input by pressing the enter/return key.
+
+### create
+|Parameter | Description |
+|:---------|:------------|
+| type | The element type to create: atom, molecule, organism, template, style, helper | 
+
+```sh
+$ butter create atom
+```
+
+|Flag | Description |
+|:----|:------------|
+| --name | The element name (required) |
+| --group | The menu group to add the element to | 
+| --dna | The DNA Dependency tracking ID | 
+| --style | The name of the supporting style sheet to create (optional) | 
+
+```sh
+$ butter create atom --name button-primary --group button --dna btn-primary --style
+```
+
+> When the `create` command executes, three things will happen:
+1. A new `~/src/materials/` file will be created: `button-primary.html` with some starter code. 
+2. A new `~/src/views/` file will be created: `button.html` with code that adds your element group to the Butter menu.
+3. A new `~/src/assets/toolkit/styles/themes/default/` file will be created: `_button-primary.scss` and included in your theme's `_style.scss`. 
+
+### launch 
+The launch command builds the toolkit assets and runs a local instance of Butter. Changes to the toolkit files are watched and the browser is automatically reloaded. 
+
+```sh
+$ butter launch
+```
+
+> The default URL is: `http://localhost:3000`
+
+### build
+The build command prepares the toolkit assets for distribution and outputs them in the `~/dist` directory. 
+
+```sh
+$ butter build 
+```
+
+### eject 
+|Parameter | Description |
+|:---------|:------------|
+| path | The output directory where the toolkit assets will be copied to |
+
+The eject command builds the toolkit assets and outputs them to the specified [path]
+
+```sh
+$ butter eject "/Users/johndoe/development/my-project/assets"
+```
+> If the directory does not exist, it will be created. 
+
+### page 
+The page command adds a link to the `Butter > Page Menu` 
+| Parameter | Description |
+|:----------|:------------|
+| --label | The link text |
+| --url | The link URL |
+
+```sh
+$ butter page --label "Home" --url "http://mysite.com/index.html"
+```
