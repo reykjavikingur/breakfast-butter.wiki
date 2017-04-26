@@ -8,13 +8,13 @@ $ npm install -g brkfst-butter-cli
 
 |Command | Description| Flags|
 |:-------|:-----------|:-----|
-|[set](#set) | Set configuration key:value pairs| --key, --value|
-|[install](#install) | Installs butter in the current directory| --username, --password, --overwrite |
-|[create](#create) | Creates the specified [element] |--name, --group, --style, --dna|
+|[set](#set) | Set configuration key:value pairs| --key<br />--value|
+|[install](#install) | Installs butter in the current directory| --username<br />--password<br />--overwrite |
+|[create](#create) | Creates the specified [element] |--name<br />--group<br />--style<br />--dna|
 |[launch](#launch) | Launch Butter and listen for changes||
 |[build](#build) | Build toolkit assets for distribution ||
 |[eject](#eject)| Runs the build command and ejects the toolkit assets directory to the specified [path]||
-|[page](#page)|Adds a link to the `Butter > Pages Menu` | --label, --url |
+|[page](#page)|Adds a link to the `Butter > Pages Menu` | --label<br />--url |
 
 ### set
 The Butter CLI has a global config file that can be edited by specifying the key:value pairs you wish to update.
@@ -56,7 +56,8 @@ $ butter install --username "johndoe" --password "F00b4rH4x0R" --overwrite
 ### create
 |Parameter | Description |
 |:---------|:------------|
-| type | The element type to create: atom, molecule, organism, template, style, helper | 
+| type | The element type to create: atom, molecule, organism, template, style, helper |
+The create command adds the necessary .html files for your new element with some started code.
 
 ```sh
 $ butter create atom
@@ -107,7 +108,8 @@ $ butter eject "/Users/johndoe/development/my-project/assets"
 > If the directory does not exist, it will be created. 
 
 ### page 
-The page command adds a link to the `Butter > Page Menu` 
+The page command adds a link to the `Butter > Page Menu`
+
 | Parameter | Description |
 |:----------|:------------|
 | --label | The link text |
