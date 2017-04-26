@@ -3,12 +3,12 @@
 
 <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
     <li>
-      <strong><a href="../Atomic-Thinking" class="wiki-page-link">Atomic Thinking</a></strong>
+      <strong><a href="./Atomic-Thinking" class="wiki-page-link">Atomic Thinking</a></strong>
     </li>
     <li>
-      <strong><a href="../Quick-Start" class="wiki-page-link">Quick Start</a></strong>
+      <strong><a href="./Quick-Start" class="wiki-page-link">Quick Start</a></strong>
     </li>
     <li>
-      <strong><a href="../The-Butter-CLI" class="wiki-page-link">The Butter CLI</a></strong>
+      <strong><a href="./The-Butter-CLI" class="wiki-page-link">The Butter CLI</a></strong>
     </li>
   </ul>
