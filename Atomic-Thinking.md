@@ -1,7 +1,12 @@
 Atomic design is a methodology composed of five distinct stages working together to create interface design systems in a more deliberate and hierarchical manner. 
 
 ## 5 Stages of Atomic Design
-![atoms, molecules, organisms, templates, pages](http://daigofuji.github.io/abcd-digipub-2014/img/atomic-web-design.gif)
+<p align="center">
+<img src="http://daigofuji.github.io/abcd-digipub-2014/img/atomic-web-design.gif" alt="atoms, molecules, organisms, templates, pages" />
+</p>
+
+***
+
 
 ### Atoms
 Atoms serve as the foundational building blocks that comprise all our user interfaces. These atoms include basic HTML elements like form labels, inputs, buttons, and others that can’t be broken down any further without ceasing to be functional.
@@ -9,11 +14,11 @@ Atoms serve as the foundational building blocks that comprise all our user inter
 #### Creating an Atom
 Run the Butter-CLI `create` command and follow the prompts.
 ```sh
-butter create atom
+$ butter create atom
 ```
 Alternatively you can skip the prompts by specifying flags with the create command
 ```sh
-butter create atom --name button-primary --group button --dna btn-primary --style button-primary
+$ butter create atom --name button-primary --group button --dna btn-primary --style button-primary
 ```
 When the command above executes three things will happen:
 1. A new `~/src/materials/` file will be created: `button-primary.html` with some starter code. 
@@ -29,7 +34,7 @@ Molecules are relatively simple groups of UI elements functioning together as a 
 #### Creating a Molecule
 Using the Butter-CLI to generate a molecule is the same as creating an atom except use the 'molecule' keyword. 
 ```sh
-butter create molecule
+$ butter create molecule
 ```
 
 ### Organisms
@@ -38,7 +43,7 @@ Organisms are relatively complex UI components composed of groups of molecules a
 #### Creating an Organism
 Using the Butter-CLI to generate an organism is the same as creating an atom or molecule except use the 'organism' keyword.
 ```sh
-butter create organism
+$ butter create organism
 ```
 
 ### Templates
@@ -47,7 +52,7 @@ Templates are page-level objects that place components into a layout. An importa
 #### Creating a Template
 Using the Butter-CLI to create a template is similar to creating an atom, molecule, or organism except use the 'template' keyword and don't worry about setting the _group_ as all templates will be grouped under the 'Templates' section of the menu. 
 ```sh
-butter create template
+$ butter create template
 ```
 
 ### Pages
@@ -61,11 +66,11 @@ Butter does not have a mechanism for displaying pages as we have found that havi
 Run the Butter-CLI `page` command and follow the prompts:
 
 ```sh
-butter page
+$ butter page
 ```
 
 Alternatively you can skip the prompts by specifing the `--label` and `--url` flags:
 ```sh
-butter page --label "Home Page" --url "http://www.mysite.com/index.html"
+$ butter page --label "Home Page" --url "http://www.mysite.com/index.html"
 ```
 
