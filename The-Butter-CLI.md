@@ -7,7 +7,7 @@ $ npm install -g brkfst-butter-cli
 ## Commands
 
 |Command | Description| Flags|
-|:-------|-----------|---------------:|
+|:-------|:--------|:---------------:|
 |[set](#set) | Set configuration key:value pairs| --key<br />--value|
 |[install](#install) | Installs butter in the current directory| --username <br />--password <br />--overwrite |
 |[create](#create) | Creates the specified [element] |--name<br />--group<br />--style<br />--dna|
