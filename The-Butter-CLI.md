@@ -10,7 +10,7 @@ $ npm install -g brkfst-butter-cli
 |:-------|:-----------|:-----|
 |[set](#set) | Set configuration key:value pairs| --key, --value|
 |[install](#install) | Installs butter in the current directory| --username, --password, --overwrite|
-|[create](#create) | Creates the specified <type>|--name, --group, --style, --dna|
+|[create](#create) | Creates the specified [element] |--name, --group, --style, --dna|
 |[launch](#launch) | Launch Butter and listen for changes||
 |[build](#build) | Build Butter||
 |[eject](#eject)| Ejects the butter `~/dist/assets` directory to the specified <path>||
