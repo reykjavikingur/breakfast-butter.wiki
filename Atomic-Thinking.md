@@ -60,7 +60,7 @@ Pages are specific instances of templates that show what a UI looks like with re
 
 In addition to demonstrating the final interface as your users will see it, pages are essential for testing the effectiveness of the underlying design system. It is at the page stage that we’re able to take a look at how all those patterns hold up when real content is applied to the design system. Does everything look great and function as it should? If the answer is no, then we can loop back and modify our molecules, organisms, and templates to better address our content’s needs.
 
-Butter does not have a mechanism for displaying pages as we have found that having content in the toolkit leads to a host of problems with delivering the toolkit as living documentation. Instead, we've created a means to add links to the Butter menu which can lead to actual pages where a templates are is being used. 
+Butter does not have a mechanism for displaying pages as we have found that having content in the toolkit leads to a host of problems with delivering the toolkit as living documentation. Instead, we've created a means to add links to the Butter menu which can lead to actual pages where a template is being used. 
 
 #### Creating a Page Link
 Run the Butter-CLI `page` command and follow the prompts:
