@@ -12,7 +12,7 @@ Atomic design is a methodology composed of five distinct stages working together
 Atoms serve as the foundational building blocks that comprise all our user interfaces. These atoms include basic HTML elements like form labels, inputs, buttons, and others that can’t be broken down any further without ceasing to be functional.
 
 #### Creating an Atom
-Run the Butter-CLI `create` command and follow the prompts.
+Run the [Butter-CLI](https://github.com/reykjavikingur/breakfast-butter/wiki/The-Butter-CLI) `create` command and follow the prompts.
 ```sh
 $ butter create atom
 ```
@@ -32,7 +32,7 @@ When the command above executes three things will happen:
 Molecules are relatively simple groups of UI elements functioning together as a unit. For example, a form label, search input, and button can join together to create a search form molecule.
 
 #### Creating a Molecule
-Using the Butter-CLI to generate a molecule is the same as creating an atom except use the 'molecule' keyword. 
+Using the [Butter-CLI](https://github.com/reykjavikingur/breakfast-butter/wiki/The-Butter-CLI) to generate a molecule is the same as creating an atom except use the 'molecule' keyword. 
 ```sh
 $ butter create molecule
 ```
@@ -41,7 +41,7 @@ $ butter create molecule
 Organisms are relatively complex UI components composed of groups of molecules and/or atoms and/or other organisms. These organisms form distinct sections of an interface.
 
 #### Creating an Organism
-Using the Butter-CLI to generate an organism is the same as creating an atom or molecule except use the 'organism' keyword.
+Using the [Butter-CLI](https://github.com/reykjavikingur/breakfast-butter/wiki/The-Butter-CLI) to generate an organism is the same as creating an atom or molecule except use the 'organism' keyword.
 ```sh
 $ butter create organism
 ```
@@ -50,7 +50,7 @@ $ butter create organism
 Templates are page-level objects that place components into a layout. An important characteristic of templates is that they focus on the page’s underlying content structure rather than the page’s final content.
 
 #### Creating a Template
-Using the Butter-CLI to create a template is similar to creating an atom, molecule, or organism except use the 'template' keyword and don't worry about setting the _group_ as all templates will be grouped under the 'Templates' section of the menu. 
+Using the [Butter-CLI](https://github.com/reykjavikingur/breakfast-butter/wiki/The-Butter-CLI) to create a template is similar to creating an atom, molecule, or organism except use the 'template' keyword and don't worry about setting the _group_ as all templates will be grouped under the 'Templates' section of the menu. 
 ```sh
 $ butter create template
 ```
@@ -63,7 +63,7 @@ In addition to demonstrating the final interface as your users will see it, page
 Butter does not have a mechanism for displaying pages as we have found that having content in the toolkit leads to a host of problems with delivering the toolkit as living documentation. Instead, we've created a means to add links to the Butter menu which can lead to actual pages where a template is being used. 
 
 #### Creating a Page Link
-Run the Butter-CLI `page` command and follow the prompts:
+Run the [Butter-CLI](https://github.com/reykjavikingur/breakfast-butter/wiki/The-Butter-CLI) `page` command and follow the prompts:
 
 ```sh
 $ butter page
