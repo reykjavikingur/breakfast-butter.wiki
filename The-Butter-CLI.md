@@ -56,7 +56,7 @@ $ butter install --username "johndoe" --password "F00b4rH4x0R" --overwrite
 ### create
 |Parameter | Description |
 |:---------|:------------|
-| type | The element type to create: atom, molecule, organism, template, style, helper |
+| type | The element type to create: atom, molecule, organism, template, style, helper, catalyst |
 
 The create command adds the necessary .html files for your new element with some starter code.
 
